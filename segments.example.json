@@ -1,0 +1,45 @@
+[
+  {
+    "id": "opening",
+    "title": "Opening",
+    "url": "/dashboard",
+    "voiceover": "Your opening narration goes here. This is what plays over the landing image or first screen.",
+    "actions": [],
+    "pointerTargets": []
+  },
+  {
+    "id": "section1",
+    "title": "First Section",
+    "url": "/dashboard",
+    "voiceover": "Narration for the first section. Reference specific numbers and the pointer will highlight them.",
+    "actions": [
+      {"type": "scroll", "target": "top"}
+    ],
+    "pointerTargets": [
+      {"at": 0.1, "x": 960, "y": 200, "hold": 0.3},
+      {"at": 0.5, "x": 500, "y": 400, "hold": 0.25}
+    ]
+  },
+  {
+    "id": "section2_navigate",
+    "title": "Navigate to Detail",
+    "url": "/some/other/page",
+    "voiceover": "When the URL changes, the browser automatically navigates. Clicks on tabs or buttons are also supported.",
+    "actions": [
+      {"type": "click", "target": "Tab Name"}
+    ],
+    "pointerTargets": [
+      {"at": 0.2, "x": 700, "y": 350, "hold": 0.4}
+    ]
+  },
+  {
+    "id": "closing",
+    "title": "Closing",
+    "url": "/dashboard",
+    "voiceover": "Your closing statement. The browser navigates back to the dashboard.",
+    "actions": [{"type": "scroll", "target": "top"}],
+    "pointerTargets": [
+      {"at": 0.1, "x": 960, "y": 300, "hold": 0.8}
+    ]
+  }
+]

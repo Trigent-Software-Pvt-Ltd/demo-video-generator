@@ -1,0 +1,27 @@
+{
+  "baseUrl": "https://your-app.vercel.app",
+  "segmentsFile": "segments.json",
+  "outputFile": "demo-final.mp4",
+
+  "voice": "en-US-RogerNeural",
+  "audioRate": "-5%",
+  "audioSpeedMultiplier": 1.2,
+
+  "openingImages": [
+    {"file": "landing1.png", "duration": 10},
+    {"file": "landing2.png", "duration": 10}
+  ],
+
+  "navigationLeadTime": 5,
+  "scrollLeadTime": 3,
+
+  "videoWidth": 1920,
+  "videoHeight": 1080,
+  "fps": 25,
+  "crf": 20,
+
+  "cursorColor": "255, 160, 0",
+  "cursorSize": 20,
+  "workDir": ".",
+  "pythonBin": null
+}

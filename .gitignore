@@ -1,0 +1,43 @@
+node_modules/
+.venv/
+gen_audio/
+gen_audio_fast/
+gen_video/
+gen_full_voiceover.mp3
+gen_transcript.json
+audit_frames/
+audit_frames_v*/
+v*_video_output/
+v*_audio/
+video_output/
+audio_segments/
+voice_samples/
+
+# Intermediate files
+tmp_*
+*.list
+audio_concat.txt
+v2_audio_concat.txt
+
+# Generated outputs (user keeps locally)
+demo-final*.mp4
+full_voiceover.mp3
+v2_full_voiceover.mp3
+timings.json
+v2_timings.json
+transcript.json
+audit-report.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific scripts (not part of the toolkit)
+generate-audio.py
+transcribe.py
+record-video.js
+record-video-v2.js
+record-video-v3.js
+assemble.sh
+assemble-v2.sh
+assemble-v3.sh

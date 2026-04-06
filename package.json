@@ -1,0 +1,36 @@
+{
+  "name": "demo-video-generator",
+  "version": "1.0.0",
+  "description": "Generate narrated demo videos with AI voiceover, Whisper-synced browser recording, and highlight overlays",
+  "main": "lib/generate-demo.js",
+  "bin": {
+    "demo-video-gen": "lib/generate-demo.js"
+  },
+  "scripts": {
+    "generate": "node lib/generate-demo.js --config demo-config.json",
+    "generate:audit": "node lib/generate-demo.js --config demo-config.json --audit",
+    "generate:custom": "node lib/generate-demo.js --config",
+    "setup": "npm install && npx playwright install chromium && node scripts/setup-python.js",
+    "setup:win": "npm install && npx playwright install chromium && uv venv .venv && .venv\\Scripts\\activate && uv pip install edge-tts faster-whisper",
+    "setup:unix": "npm install && npx playwright install chromium && uv venv .venv && source .venv/bin/activate && uv pip install edge-tts faster-whisper"
+  },
+  "keywords": [
+    "demo",
+    "video",
+    "tts",
+    "playwright",
+    "whisper",
+    "screen-recording",
+    "narration",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.59.1",
+    "sharp": "^0.34.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
